@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "antiitemframe",
+  "version": "${version}",
+  "name": "AntiItemFrame",
+  "description": "",
+  "authors": ["ykkxz"],
+  "icon": "assets/antiitemframe/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "modmenu": ["ykkxz.antiitemframe.ModMenuEntry"]
+  },
+  "mixins": ["antiitemframe.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "java": ">=21",
+    "minecraft": "1.21.x"
+  }
+}

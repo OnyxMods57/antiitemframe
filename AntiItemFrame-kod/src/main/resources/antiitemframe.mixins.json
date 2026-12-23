@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "ykkxz.antiitemframe.mixin",
+  "plugin": "ykkxz.antiitemframe.MixinSelector",
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
